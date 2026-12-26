@@ -16,6 +16,6 @@ More at [limbony.vercel.app](https://limbony.vercel.app/en), questions on [Disco
 
 1. เปิด `Limbony.dmg` แล้วลาก Limbony ไปใส่ Applications
 2. เปิด Limbony ครั้งแรก macOS จะบอกว่าตรวจสอบแอปไม่ได้ เพราะยังไม่ได้ลงทะเบียนกับ Apple กดเสร็จสิ้น
-3. ไปที่ การตั้งค่าระบบ แล้วเลือก ความเป็นส่วนตัวและความปลอดภัย เลื่อนลงแล้วกด **เปิดต่อไป** (Open Anyway)
+3. ไปที่ การตั้งค่าระบบ แล้วเลือก ความเป็นส่วนตัวและความปลอดภัย เลื่อนลงแล้วกด **ยืนยันจะเปิด**
 
 ดูเพิ่มที่ [limbony.vercel.app](https://limbony.vercel.app)
